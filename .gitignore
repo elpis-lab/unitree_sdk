@@ -1,0 +1,14 @@
+# Local Codex/workspace metadata
+/.agents/
+/.aws/
+/.codex/
+# Local editor and operating-system files
+.vscode/
+.idea/
+*~
+.DS_Store
+
+# ROS 2 / colcon output
+/livox_ros2_ws/build/
+/livox_ros2_ws/install/
+/livox_ros2_ws/log/

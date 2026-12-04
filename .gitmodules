@@ -1,0 +1,20 @@
+[submodule "unitree_sdk2"]
+    path = unitree_sdk2
+    url = https://github.com/unitreerobotics/unitree_sdk2.git
+    branch = main
+[submodule "unitree_sdk2_python"]
+    path = unitree_sdk2_python
+    url = https://github.com/unitreerobotics/unitree_sdk2_python.git
+    branch = master
+[submodule "unitree_ros2"]
+    path = unitree_ros2
+    url = https://github.com/unitreerobotics/unitree_ros2.git
+    branch = master
+[submodule "Livox-SDK2"]
+    path = Livox-SDK2
+    url = https://github.com/Livox-SDK/Livox-SDK2.git
+    branch = master
+[submodule "livox_ros2_ws/src/livox_ros_driver2"]
+    path = livox_ros2_ws/src/livox_ros_driver2
+    url = https://github.com/Livox-SDK/livox_ros_driver2.git
+    branch = master
